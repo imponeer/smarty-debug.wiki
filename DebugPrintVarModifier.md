@@ -66,6 +66,12 @@ Executes plugin function
 
 
 
+**Throws Exceptions**
+
+
+`\ErrorException`
+
+
 <hr />
 
 
